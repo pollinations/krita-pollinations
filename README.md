@@ -10,9 +10,9 @@ Requires Krita 5 or later with Python scripting enabled (bundled by default).
 The plug-in uses only Python's standard library and Krita's bundled PyQt5; do
 not install pip packages into Krita's Python.
 
-**Import from a zip** (Tools > Scripts > Import Python Plugin…): build one
-with `python package.py`, which writes `pollinations-krita.zip` next to this
-README. Import it, restart Krita, then enable **Pollinations** in
+Download [pollinations-krita.zip](https://github.com/pollinations/krita-pollinations/releases/latest/download/pollinations-krita.zip)
+and import it from **Tools > Scripts > Import Python Plugin…**. To build the ZIP
+from source, run `python package.py`. Restart Krita, then enable **Pollinations** in
 **Settings > Configure Krita > Python Plugin Manager** and restart again.
 
 **Manual install**: run
@@ -90,6 +90,6 @@ install the plug-in in a real Krita, connect, restart Krita, generate onto an
 empty canvas, then select a region on an image and edit it; confirm the
 result aligns with the region and the source is unchanged.
 
-Contracts: [Pollinations Pay device flow](../../BRING_YOUR_OWN_POLLEN.md),
+Contracts: [Pollinations Pay device flow](https://github.com/pollinations/pollinations/blob/main/BRING_YOUR_OWN_POLLEN.md),
 [image API](https://gen.pollinations.ai/docs#tag/image),
 [Krita Python plugin how-to](https://docs.krita.org/en/user_manual/python_scripting/krita_python_plugin_howto.html).

@@ -6,6 +6,7 @@ source = Path(__file__).resolve().parent
 destination = source / "pollinations-krita.zip"
 with zipfile.ZipFile(destination, "w", zipfile.ZIP_DEFLATED) as archive:
     archive.write(source / "pollinations_krita.desktop", "pollinations_krita.desktop")
+    archive.write(source / "LICENSE", "pollinations_krita/LICENSE")
     for path in sorted((source / "pollinations_krita").rglob("*.py")):
         archive.write(path, str(path.relative_to(source)))
 print(f"Wrote {destination}")
